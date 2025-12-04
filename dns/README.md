@@ -1,0 +1,1 @@
+nslookup authentication-identity-server.cloud.local localhost

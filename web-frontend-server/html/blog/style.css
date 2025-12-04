@@ -1,0 +1,96 @@
+:root {
+  --primary: #0078d7;
+  --secondary: #005a9e;
+  --bg: #f9fbff;
+  --text: #222;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 10px var(--shadow);
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px var(--shadow);
+}
+
+h1,
+h2 {
+  color: var(--primary);
+}
+
+.posts {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.posts li {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px var(--shadow);
+  transition: transform 0.2s;
+}
+
+.posts li:hover {
+  transform: translateY(-4px);
+}
+
+.posts img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+.button {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--secondary);
+}
+
+footer {
+  text-align: center;
+  background: #f1f1f1;
+  padding: 15px;
+  margin-top: 40px;
+  color: #555;
+  font-size: 0.9em;
+}

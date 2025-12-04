@@ -1,0 +1,22 @@
+$TTL 604800
+@       IN      SOA     ns1.cloud.local. admin.cloud.local. (
+                            1       ; Serial
+                            604800  ; Refresh
+                            86400   ; Retry
+                            2419200 ; Expire
+                            604800 ) ; Negative Cache TTL
+
+; Name servers
+@       IN      NS      ns1.cloud.local.
+
+; Hosts
+ns1     IN      A       172.31.0.5
+web-frontend-server     IN      A       172.31.0.2
+application-backend-server  IN  A       172.31.0.3
+relational-database-server   IN  A     172.31.0.4
+authentication-identity-server   IN  A 172.31.0.11
+object-storage-server    IN      A       172.31.0.6
+monitoring-node-exporter-server  IN  A 172.31.0.7
+monitoring-prometheus-server    IN  A 172.31.0.8
+monitoring-grafana-dashboard-server   IN  A 172.31.0.9
+api-gateway-proxy-server   IN      A       172.31.0.10

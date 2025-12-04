@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Nguyen Van A", "major": "CNTT", "gpa": 3.7},
+  {"id": 2, "name": "Tran Thi B", "major": "An ninh mạng", "gpa": 3.5},
+  {"id": 3, "name": "Le Van C", "major": "Khoa học máy tính", "gpa": 3.8},
+  {"id": 4, "name": "Pham Thi D", "major": "Hệ thống thông tin", "gpa": 3.2},
+  {"id": 5, "name": "Do Van E", "major": "Kỹ thuật phần mềm", "gpa": 3.9}
+]
